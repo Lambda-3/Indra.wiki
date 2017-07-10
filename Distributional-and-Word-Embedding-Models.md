@@ -1,0 +1,5 @@
+* [Word2Vec (W2V)](https://en.wikipedia.org/wiki/Word2vec)
+* [Global Vectors (GloVe)](https://en.wikipedia.org/wiki/GloVe_(machine_learning))
+* [Explicit Semantic Analysis (ESA)](https://en.wikipedia.org/wiki/Explicit_semantic_analysis)
+* [Dependency-Based Word Embeddings] (http://www.aclweb.org/anthology/P14-2050)
+* [Latent Semantic Analysis (LSA)](https://en.wikipedia.org/wiki/Latent_semantic_analysis)
