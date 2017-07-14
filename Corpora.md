@@ -30,4 +30,11 @@ Available only in English, this corpus was offered by:
 - [Common Crawl](http://commoncrawl.org/), this corpus was suggested by Jeffrey Pennington, Richard Socher, and Christopher Manning. For more information, please check [the official page](https://nlp.stanford.edu/projects/glove/).
 - [Google News](https://code.google.com/archive/p/word2vec/), this corpus was offered by Google. For more information, please check [the official page](https://code.google.com/archive/p/word2vec/).
 
+#### Preprocess
+The preprocess identified multi-word expressions transforming them in one unique token with underscore (Barack Obama -> Barack_Obama).
+* remove stop-words: false
+* lowercase: true
+* minimum word size: 1
+* apply stem: false
+* apply lemma: false
 
