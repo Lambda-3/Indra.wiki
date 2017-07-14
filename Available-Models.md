@@ -52,16 +52,16 @@ Indra offers dozens of pre-build models in 14 languages generated from several t
 * **lsa-pt-wiki-2014** - Latent Semantic Analysis algorithm applied to the text corpus Wikipedia 2014.
 
 ### Japanese
-* **w2v-ja-wiki-2014** - Word2Vec algorithm applied to the text corpus Wikipedia 2014;
-* **glove-ja-wiki-2014** - GloVe algorithm applied to the text corpus Wikipedia 2014;
-* **esa-ja-wiki-2014** - Explicit Semantic Analysis algorithm applied to the text corpus Wikipedia 2014;
-* **lsa-ja-wiki-2014** - Latent Semantic Analysis algorithm applied to the text corpus Wikipedia 2014.
+* **w2v-ja-wiki-2016** - Word2Vec algorithm applied to the text corpus Wikipedia 2014;
+* **glove-ja-wiki-2016** - GloVe algorithm applied to the text corpus Wikipedia 2014;
+* **esa-ja-wiki-2016** - Explicit Semantic Analysis algorithm applied to the text corpus Wikipedia 2014;
+* **lsa-ja-wiki-2016** - Latent Semantic Analysis algorithm applied to the text corpus Wikipedia 2014.
 
 ### Korean
-* **w2v-ko-wiki-2014** - Word2Vec algorithm applied to the text corpus Wikipedia 2014;
-* **glove-ko-wiki-2014** - GloVe algorithm applied to the text corpus Wikipedia 2014;
-* **esa-ko-wiki-2014** - Explicit Semantic Analysis algorithm applied to the text corpus Wikipedia 2014;
-* **lsa-ko-wiki-2014** - Latent Semantic Analysis algorithm applied to the text corpus Wikipedia 2014.
+* **w2v-ko-wiki-2016** - Word2Vec algorithm applied to the text corpus Wikipedia 2014;
+* **glove-ko-wiki-2016** - GloVe algorithm applied to the text corpus Wikipedia 2014;
+* **esa-ko-wiki-2016** - Explicit Semantic Analysis algorithm applied to the text corpus Wikipedia 2014;
+* **lsa-ko-wiki-2016** - Latent Semantic Analysis algorithm applied to the text corpus Wikipedia 2014.
 
 ### Dutch
 * **w2v-nl-wiki-2014** - Word2Vec algorithm applied to the text corpus Wikipedia 2014;
