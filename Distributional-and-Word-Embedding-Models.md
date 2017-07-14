@@ -32,6 +32,8 @@ Latent Semantic Analysis (LSA) is an algorithm that uses a collection of documen
 * [LSA in Wikipedia](https://en.wikipedia.org/wiki/Latent_semantic_analysis)
 
 ### ConceptNet Numberbatch
+ConceptNet Numberbatch consists of state-of-the-art semantic vectors (also known as word embeddings) that can be used directly as a representation of word meanings or as a starting point for further machine learning.
+It is built using an ensemble that combines models which generates by PPMI, word2vec and GloVe.
 
 #### See also:
-* paper
+* [ConceptNet 5.5: An Open Multilingual Graph of General Knowledge](https://arxiv.org/abs/1612.03975)
