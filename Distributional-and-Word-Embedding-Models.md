@@ -38,7 +38,7 @@ The Positive Pointwise Mutual Information, which works well for measuring semant
 
 ### ConceptNet Numberbatch
 ConceptNet Numberbatch consists of state-of-the-art semantic vectors (also known as word embeddings) that can be used directly as a representation of word meanings or as a starting point for further machine learning.
-It is built using an ensemble that combines models which generates by [PPMI], [Word2Vec](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#word2vec-w2v) and [GloVe](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#global-vectors-glove).
+It is built using an ensemble that combines models which generates by [PPMI](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#positive-pointwise-mutual-information-ppmi), [Word2Vec](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#word2vec-w2v) and [GloVe](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#global-vectors-glove).
 
 #### See also:
 * [ConceptNet 5.5: An Open Multilingual Graph of General Knowledge](https://arxiv.org/abs/1612.03975)
