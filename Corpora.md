@@ -22,6 +22,12 @@ During the preprocess step, we ignored Redirect and Disambiguation pages.
 * apply stem: true
 * apply lemma: false
 
-### cn-169
-?????????
+### cn-169 
+
+Available only in English, this corpus was offered by:
+
+- [ConceptNet 5.5](http://conceptnet.io/), which contains data from [Wiktionary](https://www.wiktionary.org), [WordNet](https://wordnet.princeton.edu/), and many contributors to Open Mind Common Sense projects, edited by Rob Speer
+- [Common Crawl](http://commoncrawl.org/), this corpus was suggested by Jeffrey Pennington, Richard Socher, and Christopher Manning. For more information, please check [the official page](https://nlp.stanford.edu/projects/glove/).
+- [Google News](https://code.google.com/archive/p/word2vec/), this corpus was offered by Google. For more information, please check [the official page](https://code.google.com/archive/p/word2vec/).
+
 
