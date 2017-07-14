@@ -21,7 +21,7 @@ Semantic Analysis](http://www.cs.technion.ac.il/~gabr/publications/papers/Egozi2
 * [ESA in Wikipedia](https://en.wikipedia.org/wiki/Explicit_semantic_analysis)
 
 ### Dependency-Based Word Embeddings
-the context elements are the syntactic contexts of the target word, rather than the words in a window around it.
+The context elements are the syntactic contexts of the target word, rather than the words in a window around it.
 #### See also:
 [Dependency-Based Word Embeddings](http://www.aclweb.org/anthology/P14-2050)
 
