@@ -11,7 +11,7 @@ The preprocess identified multi-word expressions transforming them in one unique
 * apply stem: false
 * apply lemma: false
 
-### wiki-2014/wiki-2016 - Wikipedia 2014/2016
+### wiki-2014 / wiki-2016 - Wikipedia 2014/2016
 Available for all languages, this corpus is the dump of the Wikipedia in 2014 (except JA and KO) and 2016 (for JA and KO).
 #### Preprocess
 During the preprocess step, we ignored Redirect and Disambiguation pages.
