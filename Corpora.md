@@ -1,6 +1,6 @@
 Each pre-build models processed one of the following text corpora.
 
-### googlenews300neg - The Google News Corpus
+### googlenews - The Google News Corpus
 Available only in English, this corpus was offered Google. For more information, please check [the official page](https://code.google.com/archive/p/word2vec/).
 
 #### Preprocess
@@ -11,15 +11,15 @@ The preprocess identified multi-word expressions transforming them in one unique
 * apply stem: false
 * apply lemma: false
 
-### wiki-2014 / wiki-2016 - Wikipedia 2014/2016
-Available for all languages, this corpus is the dump of the Wikipedia in 2014 (except JA and KO) and 2016 (for JA and KO).
+### wiki-2018 / wiki-2014 - Wikipedia 2018/2014
+Available for all languages, this corpus is the dump of the Wikipedia in 2018 for all languages and 2014 (only for English DEP model).
 #### Preprocess
 During the preprocess step, we ignored Redirect and Disambiguation pages.
 
-* remove stop-words: true
+* remove stop-words: false
 * lowercase: true
-* minimum word size: 3
-* apply stem: true
+* minimum word size: 0
+* apply stem: false
 * apply lemma: false
 
 ### cn-169 
