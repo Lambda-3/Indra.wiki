@@ -6,4 +6,4 @@ Many AI applications depend on being **semantically flexible**, i.e. coping with
 
 Distributional Semantics Models and Word Vector Models emerged as successful approaches for supporting semantic approximations due to their ability to build comprehensive **semantic approximation models** and also to their simplicity of representation.
 
-Indra is an efficient library and service to deliver **word embeddings** and **semantic relatedness** to **industry-level applications** offering 60+ pre-build models in **14 languages** and several model algorithms and corpora. Indra is powered by [spotify-annoy](https://github.com/spotify/annoy) delivering an efficient **approximate nearest neighbors** function.
+Indra is an efficient library and service to deliver **word embeddings** and **semantic relatedness** to **industry-level applications** offering 60+ pre-build models in **15 languages** and several model algorithms and corpora. Indra is powered by [spotify-annoy](https://github.com/spotify/annoy) delivering an efficient **approximate nearest neighbors** function.
