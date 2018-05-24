@@ -1,4 +1,4 @@
-Indra offers dozens of pre-build models in 14 languages generated from several text corpora using different model algorithms. The pre-build models are listed by language.
+Indra offers dozens of pre-build models in 15 languages generated from several text corpora using different model algorithms. The pre-build models are listed by language.
 
 ### English
 * **w2v-en-googlenews** - [Word2Vec](https://github.com/Lambda-3/Indra/wiki/Distributional-and-Word-Embedding-Models#word2vec-w2v) algorithm applied to the [text corpus Google News](https://github.com/Lambda-3/Indra/wiki/Corpora#googlenews300neg---the-google-news-corpus);
